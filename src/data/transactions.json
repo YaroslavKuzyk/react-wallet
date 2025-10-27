@@ -1,0 +1,120 @@
+{
+  "cardBalance": {
+    "limit": 1500,
+    "balance": 843.50
+  },
+  "transactions": [
+    {
+      "id": "1",
+      "type": "Credit",
+      "amount": 18.99,
+      "name": "Starbucks",
+      "description": "Coffee and pastry",
+      "date": "2025-10-27T08:30:00Z",
+      "pending": true,
+      "authorizedUser": "John Smith",
+      "icon": "coffee",
+      "iconBgColor": "#6F4E37"
+    },
+    {
+      "id": "2",
+      "type": "Credit",
+      "amount": 127.43,
+      "name": "IKEA",
+      "description": "Home furniture",
+      "date": "2025-10-26T14:20:00Z",
+      "pending": false,
+      "icon": "home",
+      "iconBgColor": "#0051BA"
+    },
+    {
+      "id": "3",
+      "type": "Payment",
+      "amount": 500.00,
+      "name": "Bank Transfer",
+      "description": "Monthly payment",
+      "date": "2025-10-25T10:00:00Z",
+      "pending": false,
+      "authorizedUser": "Jane Doe",
+      "icon": "building-columns",
+      "iconBgColor": "#2C5F2D"
+    },
+    {
+      "id": "4",
+      "type": "Credit",
+      "amount": 89.99,
+      "name": "Target",
+      "description": "Groceries and household items",
+      "date": "2025-10-24T16:45:00Z",
+      "pending": false,
+      "icon": "cart-shopping",
+      "iconBgColor": "#CC0000"
+    },
+    {
+      "id": "5",
+      "type": "Credit",
+      "amount": 12.50,
+      "name": "Netflix",
+      "description": "Monthly subscription",
+      "date": "2025-10-23T00:01:00Z",
+      "pending": false,
+      "icon": "tv",
+      "iconBgColor": "#E50914"
+    },
+    {
+      "id": "6",
+      "type": "Credit",
+      "amount": 45.00,
+      "name": "Shell Gas Station",
+      "description": "Fuel",
+      "date": "2025-10-22T18:30:00Z",
+      "pending": false,
+      "icon": "gas-pump",
+      "iconBgColor": "#FBCE07"
+    },
+    {
+      "id": "7",
+      "type": "Credit",
+      "amount": 156.78,
+      "name": "Amazon",
+      "description": "Electronics",
+      "date": "2025-10-20T12:15:00Z",
+      "pending": false,
+      "icon": "box",
+      "iconBgColor": "#FF9900"
+    },
+    {
+      "id": "8",
+      "type": "Payment",
+      "amount": 300.00,
+      "name": "ATM Deposit",
+      "description": "Cash deposit",
+      "date": "2025-10-18T09:00:00Z",
+      "pending": false,
+      "icon": "money-bill-wave",
+      "iconBgColor": "#27AE60"
+    },
+    {
+      "id": "9",
+      "type": "Credit",
+      "amount": 65.20,
+      "name": "Whole Foods",
+      "description": "Organic groceries",
+      "date": "2025-10-15T11:30:00Z",
+      "pending": false,
+      "icon": "leaf",
+      "iconBgColor": "#00674B"
+    },
+    {
+      "id": "10",
+      "type": "Credit",
+      "amount": 34.99,
+      "name": "Uber",
+      "description": "Ride to airport",
+      "date": "2025-10-12T06:45:00Z",
+      "pending": false,
+      "icon": "car",
+      "iconBgColor": "#000000"
+    }
+  ]
+}
